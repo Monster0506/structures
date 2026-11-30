@@ -6,6 +6,7 @@ and results where necessary; no Python expressions are evaluated here.
 """
 import math
 from file_io import read, write, read_json, write_json
+from web_host import accept, close, has, listen, respond, split, stringify
 
 
 def require_number(value):
@@ -29,6 +30,13 @@ NATIVE_FUNCTIONS = {
     "io.write": write,
     "io.readJSON": read_json,
     "io.writeJSON": write_json,
+    "net.listen": listen,
+    "net.accept": accept,
+    "net.respond": respond,
+    "net.close": close,
+    "text.split": split,
+    "object.has": has,
+    "json.stringify": stringify,
 }
 
 
